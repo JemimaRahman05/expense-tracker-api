@@ -16,7 +16,7 @@ router = APIRouter()
 bcrypt_context = CryptContext(schemes=['bcrypt'], deprecated='auto')
 OAuth2_bearer = OAuth2PasswordBearer(tokenUrl='auth/login')
 
-SECRET_KEY ='REMOVED_SECRET_KEY'
+SECRET_KEY = os.environ["SECRET_KEY"]
 ALGORITHM = 'HS256' 
 
 class CreateUsers(BaseModel):
